@@ -31,7 +31,17 @@ WebSocket is widely used in real-time applications, such as:
 
 ### Safety and Security of WebSocket
 
-WebSocket is not secure, so avoid using WebSocket for sending sensitive information.
+WebSocket is not secure, so avoid using WebSocket for sending sensitive information. The WebSocket protocol doesn’t handle authorization or authentication. to solve the WebSocket authentication problem well is a “ticket”-based authentication system. Broadly speaking, it works like this:
+
+* When the client-side code decides to open a WebSocket, it contacts the HTTP server to obtain an authorization “ticket”.
+
+* The server generates this ticket. It typically contains some sort of user/account ID, the IP of the client requesting the ticket, a timestamp, and any other sort of internal record keeping you might need.
+
+* The server stores this ticket (i.e. in a database or cache), and also returns it to the client.
+
+* The client opens the WebSocket connection, and sends along this “ticket” as part of an initial handshake.
+
+* The server can then compare this ticket, check source IPs, verify that the ticket hasn’t been re-used and hasn’t expired, and do any other sort of permission checking. If all goes well, the WebSocket connection is now verified.
 
 Check out the article from Heroku:
 https://devcenter.heroku.com/articles/websocket-security
