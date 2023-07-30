@@ -73,7 +73,7 @@ Here are the features provided by Socket.IO over plain WebSockets:
 
 The frontend of this project is built with React.JS. So the Socket.IO client can reference the JavaScript version of Socket.IO. And here is the link https://socket.io/docs/v3/client-installation/ 
 
-The backend of this project is using Flask and Python. So, we need to use Flask-SocketIO. And here is the link https://flask-socketio.readthedocs.io/en/latest/intro.html#
+The backend of this project is using Flask and Python. So, we need to use Flask-SocketIO. And here is the link https://flask-socketio.readthedocs.io/en/latest/intro.html
 
 
 
