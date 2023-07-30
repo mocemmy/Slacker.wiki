@@ -10,6 +10,10 @@ WebSocket is a computer communications protocol, providing full-duplex communica
 
 ### WebSocket vs HTTP?
 
+The WebSocket protocol enables interaction between a [web browser](https://en.wikipedia.org/wiki/Web_browser) (or other [client](https://en.wikipedia.org/wiki/Client_(computing)) application) and a [web server](https://en.wikipedia.org/wiki/Web_server) with lower overhead than half-duplex alternatives such as HTTP [polling](https://en.wikipedia.org/wiki/Polling_(computer_science)), facilitating real-time data transfer from and to the server. This is made possible by providing a standardized way for the server to send content to the client without being first requested by the client, and allowing messages to be passed back and forth while keeping the connection open. In this way, a two-way ongoing conversation can take place between the client and the server.
+
+
+
 ### Usage and Application of WebSocket
 
 ### Safety and Security of WebSocket
