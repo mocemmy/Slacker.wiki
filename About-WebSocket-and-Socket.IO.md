@@ -16,7 +16,25 @@ Simply put, HTTP requires the client to send requests to the server to retrieve 
 
 ### Usage and Application of WebSocket
 
+WebSocket is widely used in real-time applications, such as:
+1. Real-time Feeds
+2. Real-time Multiplayer Gaming
+3. Real-time Collaborative Editing
+4. Real-time Data Visualization
+5. Real-time Multimedia Chat
+6. Audio / Video Chat with WebRTC
+7. E-Learning Applications
+8. Real-time Location Apps
+9. Real-time User Behavior
+10. Real-time Sports / Event Updates
+
+
 ### Safety and Security of WebSocket
+
+WebSocket is not secure, so avoid using WebSocket for sending sensitive information.
+
+Check out the article from Heroku:
+https://devcenter.heroku.com/articles/websocket-security
 
 ## Socket.IO
 
