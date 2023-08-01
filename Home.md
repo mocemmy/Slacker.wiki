@@ -1,4 +1,3 @@
 # Slack Clone Wiki
 
-https://slacker-chat-collab.onrender.com/app
-
+[project link on render](https://slacker-chat-collab.onrender.com/app)
