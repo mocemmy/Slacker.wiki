@@ -1,3 +1,3 @@
 # Slack Clone Wiki
 
-[project link on render](https://slacker-chat-collab.onrender.com/app)
+[View the live app on render!](https://slacker-chat-collab.onrender.com/app)
