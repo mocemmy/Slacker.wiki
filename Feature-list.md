@@ -4,7 +4,7 @@
 * Users should be able to update their profile
 * Users should be able to delete their account
 # Servers
-* Users should be able to view all publicly created servers.
+* Users should be able to view all servers they are members of.
 * Users should be able to create new servers.
 * Users should be able to update servers they created.
 * Users should be able to delete servers they created.
